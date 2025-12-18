@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/app_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="الناشر الذكي"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/app_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="النشر التلقائي في المجموعات"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary"
+        android:textAlignment="center"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Stats -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="32dp"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/stat_card_bg"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/selected_lists"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 قائمة"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="قوائم محددة"
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/stat_card_bg"
+            android:padding="16dp"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:id="@+id/total_links"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 رابط"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/secondary"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="روابط للنشر"
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Buttons -->
+    <Button
+        android:id="@+id/start_button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="بدء النشر"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/button_primary_bg"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/test_mode_button"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="وضع التجربة"
+        android:textSize="16sp"
+        android:background="@drawable/button_secondary_bg"
+        android:textColor="@color/primary"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/settings_button"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="الإعدادات"
+        android:textSize="16sp"
+        android:background="@drawable/button_secondary_bg"
+        android:textColor="@color/primary" />
+
+</LinearLayout>
